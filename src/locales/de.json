@@ -15,12 +15,12 @@
       "remainingCards": "Die übrigen 2 Karten jeder Stufe legst du zurück in die Schachtel."
     },
     "difficultyLevel": {
-      "title": "Difficulty Level",
-      "easy": "Easy",
-      "hard": "Hard",
+      "title": "Schwierigkeitsgrad",
+      "easy": "Einfach",
+      "hard": "Schwer",
       "level1": "Standard",
-      "level2": "Connoisseur Variant",
-      "level3": "Special Challenge"
+      "level2": "Kenner-Variante",
+      "level3": "Besondere Herausforderung"
     }
   },
   "round": {
